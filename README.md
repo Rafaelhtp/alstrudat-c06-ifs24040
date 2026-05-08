@@ -1,4 +1,4 @@
-# alstrudat-c00-ifs24040
+# alstrudat-c06-ifs24040
 # Ways to Climb
 
 ## Description
