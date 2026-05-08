@@ -22,8 +22,17 @@ Untuk setiap test case, cetak baris dengan format:
 ## Test Cases
 | No | Input (input*.txt)  | Expected Output (expected*.txt)                                                   | Keterangan               | Bobot |
 |----|---------------------|-----------------------------------------------------------------------------------|--------------------------|-------|
-| 1  | 3 1 2 3             | 1: 1 cara 2: 2 cara 3: 3 cara                                                     | Kasus dasar              | 10%   |
-| 2  | 4 4 5 6 7           | 4: 5 cara 5: 8 cara 6: 13 cara 7: 21 cara                                         | Kasus Kecil              | 10%   |
+| 1  | 3 
+1 
+2 
+3             | 1: 1 cara 
+2: 2 cara 
+3: 3 cara                                                     | Kasus dasar              | 10%   |
+| 2  | 4
+4 
+5 
+6 
+7           | 4: 5 cara 5: 8 cara 6: 13 cara 7: 21 cara                                         | Kasus Kecil              | 10%   |
 | 3  | 3 0 1 2             | 0: 1 cara 1: 1 cara 2: 2 cara                                                     | Edge case (N=0)          | 12%   |
 | 4  | 5 8 9 10 15 20      | 8: 34 cara 9: 55 cara 10: 89 cara 15: 987 cara 20: 10946 cara                     | Kasus Menengah           | 12%   |
 | 5  | 3 25 30 35          | 25: 121393 cara 30: 1346269 cara 35: 14930352 cara                                | Angka besar              | 10%   |
