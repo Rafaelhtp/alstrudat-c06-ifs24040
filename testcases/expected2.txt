@@ -1,0 +1,4 @@
+4: 5 cara
+5: 8 cara
+6: 13 cara
+7: 21 cara
