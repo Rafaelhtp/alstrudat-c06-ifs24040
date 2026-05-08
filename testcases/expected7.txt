@@ -1,0 +1,6 @@
+11: 89 cara
+12: 144 cara
+13: 233 cara
+14: 377 cara
+16: 987 cara
+18: 2584 cara

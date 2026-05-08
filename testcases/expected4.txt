@@ -1,0 +1,5 @@
+8: 34 cara
+9: 55 cara
+10: 89 cara
+15: 987 cara
+20: 10946 cara

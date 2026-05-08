@@ -1,0 +1,3 @@
+0: 1 cara
+1: 1 cara
+2: 2 cara
