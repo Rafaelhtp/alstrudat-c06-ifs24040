@@ -30,7 +30,7 @@ Untuk setiap test case, cetak baris dengan format:
 | 6  | 2 40 0              | 40: 165580141 cara 0: 1 cara                                                      | Maksimal N + Edge        | 10%   |
 | 7  | 6 11 12 13 14 16 18 | 11: 89 cara 12: 144 cara 13: 233 cara 14: 377 cara 16: 987 cara 18: 2584 cara     | Variasi Menengah         | 9%    |
 | 8  | 4 19 21 22 23       | 19: 4181 cara 21: 10946 cara 22: 17711 cara 23: 28657 cara                        | Validasi Fibonacci       | 9%    |
-| 9  | 5 24 26 28 32 36    | 24: 46368 cara 26: 196418 cara 28: 832040 cara 32: 3524578 cara 36: 24157817 cara | Angka besar variasi      | 9%    |
+| 9  | 5 24 26 28 32 36    | 24: 75025 cara 26: 196418 cara 28: 832040 cara 32: 3524578 cara 36: 24157817 cara | Angka besar variasi      | 9%    |
 | 10 | 3 37 38 39          | 37: 39088169 cara 38: 63245986 cara 39: 102334155 cara                            | Mendekati batas Maksimal | 9%    |
 
 **Total Bobot: 100%**
