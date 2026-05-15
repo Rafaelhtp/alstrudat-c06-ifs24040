@@ -8,16 +8,18 @@ public class App {
 
         if (scanner.hasNextInt()) {
             int T = scanner.nextInt();
-            int[] inputs = new int[T];
 
             for (int i = 0; i < T; i++) {
-                inputs[i] = scanner.nextInt();
-            }
-
-            for (int i = 0; i < T; i++) {
-                int N = inputs[i];
+                int N = scanner.nextInt();
                 long result = Program.waysToClimb(N);
-                System.out.println(N + ": " + result + " cara");
+                
+                // Menggunakan print (bukan println) untuk mengontrol enter
+                System.out.print(N + ": " + result + " cara");
+                
+                // Tambahkan enter (\n) HANYA JIKA bukan baris terakhir
+                if (i < T - 1) {
+                    System.out.print("\n");
+                }
             }
         }
 
