@@ -22,7 +22,9 @@ total_score=0
 index=1
 
 # Baca bobot dari file weights.txt
-while read -r weight; do
+while read -r weight || [ -n "$weight" ]; do
+  # Buang carriage return (CRLF di Windows) agar aritmetika tidak error
+  weight="${weight//$'\r'/}"
   echo "|--------------------------------------------------|"
   echo "Test Case $index"
   input_file="testcases/input$index.txt"
@@ -39,8 +41,16 @@ while read -r weight; do
 
   echo "🚀 Running test case $index (Weight: $weight%)..."
 
-  # Jalankan program dengan input dari file dan simpan outputnya
-  java -cp target/app.jar del.alstrudat.App < "$input_file" > "$output_file"
+  # Jalankan program dengan batas waktu 2 detik (rekursi polos akan timeout)
+  timeout 2s java -cp target/app.jar del.alstrudat.App < "$input_file" > "$output_file"
+  exit_code=$?
+
+  # Exit code 124 berarti program dihentikan oleh timeout
+  if [ "$exit_code" -eq 124 ]; then
+    echo "⏱️ Test case $index failed! Time Limit Exceeded (> 2s)"
+    index=$((index + 1))
+    continue
+  fi
 
   # Simpan output aktual ke dalam folder 'testcases' (actual_output)
   cp "$output_file" "$actual_output_file"
@@ -52,7 +62,7 @@ while read -r weight; do
   cat "$expected_file"
 
   # Bandingkan output dengan expected output
-  if diff -q "$output_file" "$expected_file" > /dev/null; then
+  if diff -q --strip-trailing-cr "$output_file" "$expected_file" > /dev/null; then
     echo "✅ Test case $index passed! (+$weight%)"
     total_score=$((total_score + weight))
   else
