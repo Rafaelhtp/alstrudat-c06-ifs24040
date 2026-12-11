@@ -23,7 +23,7 @@ public class App {
                 // Gunakan print biasa agar kita bisa mengontrol enter
                 System.out.print(N + ": " + result + " cara");
                 
-                // Tambahkan enter (\n) HANYA JIKA bukan baris yang paling terakhir
+            
                 if (i < T - 1) {
                     System.out.print("\n");
                 }
